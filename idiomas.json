@@ -1158,5 +1158,77 @@
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v17/ruRU.json",
     "version_idioma": "17",
     "version_minima_programa": "4.0.0.3"
+  },
+  {
+    "codigo": "esES",
+    "nombre": "Español",
+    "bandera": "🇪🇸",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/esES.json",
+    "version_idioma": "18",
+    "version_minima_programa": "4.0.0.4"
+  },
+  {
+    "codigo": "enEN",
+    "nombre": "English",
+    "bandera": "🇬🇧",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/enEN.json",
+    "version_idioma": "18",
+    "version_minima_programa": "4.0.0.4"
+  },
+  {
+    "codigo": "frFR",
+    "nombre": "Français",
+    "bandera": "🇫🇷",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/frFR.json",
+    "version_idioma": "18",
+    "version_minima_programa": "4.0.0.4"
+  },
+  {
+    "codigo": "deDE",
+    "nombre": "Deutsch",
+    "bandera": "🇩🇪",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/deDE.json",
+    "version_idioma": "18",
+    "version_minima_programa": "4.0.0.4"
+  },
+  {
+    "codigo": "itIT",
+    "nombre": "Italiano",
+    "bandera": "🇮🇹",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/itIT.json",
+    "version_idioma": "18",
+    "version_minima_programa": "4.0.0.4"
+  },
+  {
+    "codigo": "ptPT",
+    "nombre": "Português",
+    "bandera": "🇵🇹",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/ptPT.json",
+    "version_idioma": "18",
+    "version_minima_programa": "4.0.0.4"
+  },
+  {
+    "codigo": "vaES",
+    "nombre": "Valencià",
+    "bandera": "🇪🇸",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/vaES.json",
+    "version_idioma": "18",
+    "version_minima_programa": "4.0.0.4"
+  },
+  {
+    "codigo": "caES",
+    "nombre": "Català",
+    "bandera": "🇪🇸",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/caES.json",
+    "version_idioma": "18",
+    "version_minima_programa": "4.0.0.4"
+  },
+  {
+    "codigo": "ruRU",
+    "nombre": "Русский",
+    "bandera": "🇷🇺",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/ruRU.json",
+    "version_idioma": "18",
+    "version_minima_programa": "4.0.0.4"
   }
 ]
