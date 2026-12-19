@@ -5,7 +5,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v1/esES.json",
     "version_idioma": "1",
-    "version_minima_programa": "3.0.0.7"
+    "version_minima_programa": "3.0.0.7",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -13,7 +14,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v1/enEN.json",
     "version_idioma": "1",
-    "version_minima_programa": "3.0.0.7"
+    "version_minima_programa": "3.0.0.7",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -21,7 +23,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v1/frFR.json",
     "version_idioma": "1",
-    "version_minima_programa": "3.0.0.7"
+    "version_minima_programa": "3.0.0.7",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -29,7 +32,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v1/deDE.json",
     "version_idioma": "1",
-    "version_minima_programa": "3.0.0.7"
+    "version_minima_programa": "3.0.0.7",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -37,7 +41,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v1/itIT.json",
     "version_idioma": "1",
-    "version_minima_programa": "3.0.0.7"
+    "version_minima_programa": "3.0.0.7",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -45,7 +50,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v1/ptPT.json",
     "version_idioma": "1",
-    "version_minima_programa": "3.0.0.7"
+    "version_minima_programa": "3.0.0.7",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -53,7 +59,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v1/vaES.json",
     "version_idioma": "1",
-    "version_minima_programa": "3.0.0.7"
+    "version_minima_programa": "3.0.0.7",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -61,7 +68,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v1/caES.json",
     "version_idioma": "1",
-    "version_minima_programa": "3.0.0.7"
+    "version_minima_programa": "3.0.0.7",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "esES",
@@ -69,7 +77,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v2/esES.json",
     "version_idioma": "2",
-    "version_minima_programa": "3.0.0.8"
+    "version_minima_programa": "3.0.0.8",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -77,7 +86,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v2/enEN.json",
     "version_idioma": "2",
-    "version_minima_programa": "3.0.0.8"
+    "version_minima_programa": "3.0.0.8",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -85,7 +95,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v2/frFR.json",
     "version_idioma": "2",
-    "version_minima_programa": "3.0.0.8"
+    "version_minima_programa": "3.0.0.8",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -93,7 +104,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v2/deDE.json",
     "version_idioma": "2",
-    "version_minima_programa": "3.0.0.8"
+    "version_minima_programa": "3.0.0.8",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -101,7 +113,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v2/itIT.json",
     "version_idioma": "2",
-    "version_minima_programa": "3.0.0.8"
+    "version_minima_programa": "3.0.0.8",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -109,7 +122,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v2/ptPT.json",
     "version_idioma": "2",
-    "version_minima_programa": "3.0.0.8"
+    "version_minima_programa": "3.0.0.8",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -117,7 +131,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v2/vaES.json",
     "version_idioma": "2",
-    "version_minima_programa": "3.0.0.8"
+    "version_minima_programa": "3.0.0.8",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -125,7 +140,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v2/caES.json",
     "version_idioma": "2",
-    "version_minima_programa": "3.0.0.8"
+    "version_minima_programa": "3.0.0.8",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "esES",
@@ -133,7 +149,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v3/esES.json",
     "version_idioma": "3",
-    "version_minima_programa": "3.0.0.9"
+    "version_minima_programa": "3.0.0.9",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -141,7 +158,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v3/enEN.json",
     "version_idioma": "3",
-    "version_minima_programa": "3.0.0.9"
+    "version_minima_programa": "3.0.0.9",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -149,7 +167,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v3/frFR.json",
     "version_idioma": "3",
-    "version_minima_programa": "3.0.0.9"
+    "version_minima_programa": "3.0.0.9",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -157,7 +176,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v3/deDE.json",
     "version_idioma": "3",
-    "version_minima_programa": "3.0.0.9"
+    "version_minima_programa": "3.0.0.9",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -165,7 +185,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v3/itIT.json",
     "version_idioma": "3",
-    "version_minima_programa": "3.0.0.9"
+    "version_minima_programa": "3.0.0.9",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -173,7 +194,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v3/ptPT.json",
     "version_idioma": "3",
-    "version_minima_programa": "3.0.0.9"
+    "version_minima_programa": "3.0.0.9",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -181,7 +203,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v3/vaES.json",
     "version_idioma": "3",
-    "version_minima_programa": "3.0.0.9"
+    "version_minima_programa": "3.0.0.9",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -189,7 +212,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v3/caES.json",
     "version_idioma": "3",
-    "version_minima_programa": "3.0.0.9"
+    "version_minima_programa": "3.0.0.9",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "esES",
@@ -197,7 +221,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v4/esES.json",
     "version_idioma": "4",
-    "version_minima_programa": "3.0.0.10"
+    "version_minima_programa": "3.0.0.10",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -205,7 +230,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v4/enEN.json",
     "version_idioma": "4",
-    "version_minima_programa": "3.0.0.10"
+    "version_minima_programa": "3.0.0.10",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -213,7 +239,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v4/frFR.json",
     "version_idioma": "4",
-    "version_minima_programa": "3.0.0.10"
+    "version_minima_programa": "3.0.0.10",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -221,7 +248,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v4/deDE.json",
     "version_idioma": "4",
-    "version_minima_programa": "3.0.0.10"
+    "version_minima_programa": "3.0.0.10",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -229,7 +257,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v4/itIT.json",
     "version_idioma": "4",
-    "version_minima_programa": "3.0.0.10"
+    "version_minima_programa": "3.0.0.10",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -237,7 +266,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v4/ptPT.json",
     "version_idioma": "4",
-    "version_minima_programa": "3.0.0.10"
+    "version_minima_programa": "3.0.0.10",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -245,7 +275,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v4/vaES.json",
     "version_idioma": "4",
-    "version_minima_programa": "3.0.0.10"
+    "version_minima_programa": "3.0.0.10",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -253,7 +284,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v4/caES.json",
     "version_idioma": "4",
-    "version_minima_programa": "3.0.0.10"
+    "version_minima_programa": "3.0.0.10",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "esES",
@@ -261,7 +293,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v5/esES.json",
     "version_idioma": "5",
-    "version_minima_programa": "3.0.0.11"
+    "version_minima_programa": "3.0.0.11",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -269,7 +302,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v5/enEN.json",
     "version_idioma": "5",
-    "version_minima_programa": "3.0.0.11"
+    "version_minima_programa": "3.0.0.11",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -277,7 +311,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v5/frFR.json",
     "version_idioma": "5",
-    "version_minima_programa": "3.0.0.11"
+    "version_minima_programa": "3.0.0.11",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -285,7 +320,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v5/deDE.json",
     "version_idioma": "5",
-    "version_minima_programa": "3.0.0.11"
+    "version_minima_programa": "3.0.0.11",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -293,7 +329,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v5/itIT.json",
     "version_idioma": "5",
-    "version_minima_programa": "3.0.0.11"
+    "version_minima_programa": "3.0.0.11",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -301,7 +338,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v5/ptPT.json",
     "version_idioma": "5",
-    "version_minima_programa": "3.0.0.11"
+    "version_minima_programa": "3.0.0.11",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -309,7 +347,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v5/vaES.json",
     "version_idioma": "5",
-    "version_minima_programa": "3.0.0.11"
+    "version_minima_programa": "3.0.0.11",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -317,7 +356,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v5/caES.json",
     "version_idioma": "5",
-    "version_minima_programa": "3.0.0.11"
+    "version_minima_programa": "3.0.0.11",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "esES",
@@ -325,7 +365,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v6/esES.json",
     "version_idioma": "6",
-    "version_minima_programa": "3.0.0.14"
+    "version_minima_programa": "3.0.0.14",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -333,7 +374,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v6/enEN.json",
     "version_idioma": "6",
-    "version_minima_programa": "3.0.0.14"
+    "version_minima_programa": "3.0.0.14",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -341,7 +383,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v6/frFR.json",
     "version_idioma": "6",
-    "version_minima_programa": "3.0.0.14"
+    "version_minima_programa": "3.0.0.14",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -349,7 +392,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v6/deDE.json",
     "version_idioma": "6",
-    "version_minima_programa": "3.0.0.14"
+    "version_minima_programa": "3.0.0.14",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -357,7 +401,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v6/itIT.json",
     "version_idioma": "6",
-    "version_minima_programa": "3.0.0.14"
+    "version_minima_programa": "3.0.0.14",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -365,7 +410,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v6/ptPT.json",
     "version_idioma": "6",
-    "version_minima_programa": "3.0.0.14"
+    "version_minima_programa": "3.0.0.14",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -373,7 +419,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v6/vaES.json",
     "version_idioma": "6",
-    "version_minima_programa": "3.0.0.14"
+    "version_minima_programa": "3.0.0.14",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -381,7 +428,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v6/caES.json",
     "version_idioma": "6",
-    "version_minima_programa": "3.0.0.14"
+    "version_minima_programa": "3.0.0.14",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "esES",
@@ -389,7 +437,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v7/esES.json",
     "version_idioma": "7",
-    "version_minima_programa": "3.0.0.15"
+    "version_minima_programa": "3.0.0.15",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -397,7 +446,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v7/enEN.json",
     "version_idioma": "7",
-    "version_minima_programa": "3.0.0.15"
+    "version_minima_programa": "3.0.0.15",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -405,7 +455,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v7/frFR.json",
     "version_idioma": "7",
-    "version_minima_programa": "3.0.0.15"
+    "version_minima_programa": "3.0.0.15",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -413,7 +464,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v7/deDE.json",
     "version_idioma": "7",
-    "version_minima_programa": "3.0.0.15"
+    "version_minima_programa": "3.0.0.15",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -421,7 +473,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v7/itIT.json",
     "version_idioma": "7",
-    "version_minima_programa": "3.0.0.15"
+    "version_minima_programa": "3.0.0.15",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -429,7 +482,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v7/ptPT.json",
     "version_idioma": "7",
-    "version_minima_programa": "3.0.0.15"
+    "version_minima_programa": "3.0.0.15",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -437,7 +491,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v7/vaES.json",
     "version_idioma": "7",
-    "version_minima_programa": "3.0.0.15"
+    "version_minima_programa": "3.0.0.15",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -445,7 +500,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v7/caES.json",
     "version_idioma": "7",
-    "version_minima_programa": "3.0.0.15"
+    "version_minima_programa": "3.0.0.15",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "esES",
@@ -453,7 +509,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v8/esES.json",
     "version_idioma": "8",
-    "version_minima_programa": "3.0.0.18"
+    "version_minima_programa": "3.0.0.18",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -461,7 +518,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v8/enEN.json",
     "version_idioma": "8",
-    "version_minima_programa": "3.0.0.18"
+    "version_minima_programa": "3.0.0.18",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -469,7 +527,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v8/frFR.json",
     "version_idioma": "8",
-    "version_minima_programa": "3.0.0.18"
+    "version_minima_programa": "3.0.0.18",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -477,7 +536,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v8/deDE.json",
     "version_idioma": "8",
-    "version_minima_programa": "3.0.0.18"
+    "version_minima_programa": "3.0.0.18",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -485,7 +545,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v8/itIT.json",
     "version_idioma": "8",
-    "version_minima_programa": "3.0.0.18"
+    "version_minima_programa": "3.0.0.18",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -493,7 +554,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v8/ptPT.json",
     "version_idioma": "8",
-    "version_minima_programa": "3.0.0.18"
+    "version_minima_programa": "3.0.0.18",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -501,7 +563,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v8/vaES.json",
     "version_idioma": "8",
-    "version_minima_programa": "3.0.0.18"
+    "version_minima_programa": "3.0.0.18",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -509,7 +572,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v8/caES.json",
     "version_idioma": "8",
-    "version_minima_programa": "3.0.0.18"
+    "version_minima_programa": "3.0.0.18",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "esES",
@@ -517,7 +581,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v9/esES.json",
     "version_idioma": "9",
-    "version_minima_programa": "3.0.0.19"
+    "version_minima_programa": "3.0.0.19",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -525,7 +590,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v9/enEN.json",
     "version_idioma": "9",
-    "version_minima_programa": "3.0.0.19"
+    "version_minima_programa": "3.0.0.19",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -533,7 +599,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v9/frFR.json",
     "version_idioma": "9",
-    "version_minima_programa": "3.0.0.19"
+    "version_minima_programa": "3.0.0.19",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -541,7 +608,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v9/deDE.json",
     "version_idioma": "9",
-    "version_minima_programa": "3.0.0.19"
+    "version_minima_programa": "3.0.0.19",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -549,7 +617,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v9/itIT.json",
     "version_idioma": "9",
-    "version_minima_programa": "3.0.0.19"
+    "version_minima_programa": "3.0.0.19",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -557,7 +626,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v9/ptPT.json",
     "version_idioma": "9",
-    "version_minima_programa": "3.0.0.19"
+    "version_minima_programa": "3.0.0.19",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -565,7 +635,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v9/vaES.json",
     "version_idioma": "9",
-    "version_minima_programa": "3.0.0.19"
+    "version_minima_programa": "3.0.0.19",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -573,7 +644,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v9/caES.json",
     "version_idioma": "9",
-    "version_minima_programa": "3.0.0.19"
+    "version_minima_programa": "3.0.0.19",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "ruRU",
@@ -581,7 +653,8 @@
     "bandera": "🇷🇺",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v9/ruRU.json",
     "version_idioma": "9",
-    "version_minima_programa": "3.0.0.19"
+    "version_minima_programa": "3.0.0.19",
+    "nombre_en": "Russian"
   },
   {
     "codigo": "esES",
@@ -589,7 +662,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v10/esES.json",
     "version_idioma": "10",
-    "version_minima_programa": "3.0.0.20"
+    "version_minima_programa": "3.0.0.20",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -597,7 +671,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v10/enEN.json",
     "version_idioma": "10",
-    "version_minima_programa": "3.0.0.20"
+    "version_minima_programa": "3.0.0.20",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -605,7 +680,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v10/frFR.json",
     "version_idioma": "10",
-    "version_minima_programa": "3.0.0.20"
+    "version_minima_programa": "3.0.0.20",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -613,7 +689,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v10/deDE.json",
     "version_idioma": "10",
-    "version_minima_programa": "3.0.0.20"
+    "version_minima_programa": "3.0.0.20",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -621,7 +698,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v10/itIT.json",
     "version_idioma": "10",
-    "version_minima_programa": "3.0.0.20"
+    "version_minima_programa": "3.0.0.20",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -629,7 +707,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v10/ptPT.json",
     "version_idioma": "10",
-    "version_minima_programa": "3.0.0.20"
+    "version_minima_programa": "3.0.0.20",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -637,7 +716,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v10/vaES.json",
     "version_idioma": "10",
-    "version_minima_programa": "3.0.0.20"
+    "version_minima_programa": "3.0.0.20",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -645,7 +725,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v10/caES.json",
     "version_idioma": "10",
-    "version_minima_programa": "3.0.0.20"
+    "version_minima_programa": "3.0.0.20",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "ruRU",
@@ -653,7 +734,8 @@
     "bandera": "🇷🇺",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v10/ruRU.json",
     "version_idioma": "10",
-    "version_minima_programa": "3.0.0.20"
+    "version_minima_programa": "3.0.0.20",
+    "nombre_en": "Russian"
   },
   {
     "codigo": "esES",
@@ -661,7 +743,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v11/esES.json",
     "version_idioma": "11",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -669,7 +752,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v11/enEN.json",
     "version_idioma": "11",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -677,7 +761,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v11/frFR.json",
     "version_idioma": "11",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -685,7 +770,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v11/deDE.json",
     "version_idioma": "11",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -693,7 +779,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v11/itIT.json",
     "version_idioma": "11",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -701,7 +788,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v11/ptPT.json",
     "version_idioma": "11",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -709,7 +797,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v11/vaES.json",
     "version_idioma": "11",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -717,7 +806,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v11/caES.json",
     "version_idioma": "11",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "ruRU",
@@ -725,7 +815,8 @@
     "bandera": "🇷🇺",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v11/ruRU.json",
     "version_idioma": "11",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "Russian"
   },
   {
     "codigo": "esES",
@@ -733,7 +824,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v12/esES.json",
     "version_idioma": "12",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -741,7 +833,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v12/enEN.json",
     "version_idioma": "12",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -749,7 +842,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v12/frFR.json",
     "version_idioma": "12",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -757,7 +851,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v12/deDE.json",
     "version_idioma": "12",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -765,7 +860,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v12/itIT.json",
     "version_idioma": "12",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -773,7 +869,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v12/ptPT.json",
     "version_idioma": "12",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -781,7 +878,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v12/vaES.json",
     "version_idioma": "12",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -789,7 +887,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v12/caES.json",
     "version_idioma": "12",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "ruRU",
@@ -797,7 +896,8 @@
     "bandera": "🇷🇺",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v12/ruRU.json",
     "version_idioma": "12",
-    "version_minima_programa": "3.0.0.21"
+    "version_minima_programa": "3.0.0.21",
+    "nombre_en": "Russian"
   },
   {
     "codigo": "esES",
@@ -805,7 +905,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v13/esES.json",
     "version_idioma": "13",
-    "version_minima_programa": "3.0.0.22"
+    "version_minima_programa": "3.0.0.22",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -813,7 +914,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v13/enEN.json",
     "version_idioma": "13",
-    "version_minima_programa": "3.0.0.22"
+    "version_minima_programa": "3.0.0.22",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -821,7 +923,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v13/frFR.json",
     "version_idioma": "13",
-    "version_minima_programa": "3.0.0.22"
+    "version_minima_programa": "3.0.0.22",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -829,7 +932,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v13/deDE.json",
     "version_idioma": "13",
-    "version_minima_programa": "3.0.0.22"
+    "version_minima_programa": "3.0.0.22",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -837,7 +941,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v13/itIT.json",
     "version_idioma": "13",
-    "version_minima_programa": "3.0.0.22"
+    "version_minima_programa": "3.0.0.22",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -845,7 +950,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v13/ptPT.json",
     "version_idioma": "13",
-    "version_minima_programa": "3.0.0.22"
+    "version_minima_programa": "3.0.0.22",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -853,7 +959,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v13/vaES.json",
     "version_idioma": "13",
-    "version_minima_programa": "3.0.0.22"
+    "version_minima_programa": "3.0.0.22",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -861,7 +968,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v13/caES.json",
     "version_idioma": "13",
-    "version_minima_programa": "3.0.0.22"
+    "version_minima_programa": "3.0.0.22",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "ruRU",
@@ -869,7 +977,8 @@
     "bandera": "🇷🇺",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v13/ruRU.json",
     "version_idioma": "13",
-    "version_minima_programa": "3.0.0.22"
+    "version_minima_programa": "3.0.0.22",
+    "nombre_en": "Russian"
   },
   {
     "codigo": "esES",
@@ -877,7 +986,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v14/esES.json",
     "version_idioma": "14",
-    "version_minima_programa": "3.0.0.24"
+    "version_minima_programa": "3.0.0.24",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -885,7 +995,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v14/enEN.json",
     "version_idioma": "14",
-    "version_minima_programa": "3.0.0.24"
+    "version_minima_programa": "3.0.0.24",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -893,7 +1004,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v14/frFR.json",
     "version_idioma": "14",
-    "version_minima_programa": "3.0.0.24"
+    "version_minima_programa": "3.0.0.24",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -901,7 +1013,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v14/deDE.json",
     "version_idioma": "14",
-    "version_minima_programa": "3.0.0.24"
+    "version_minima_programa": "3.0.0.24",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -909,7 +1022,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v14/itIT.json",
     "version_idioma": "14",
-    "version_minima_programa": "3.0.0.24"
+    "version_minima_programa": "3.0.0.24",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -917,7 +1031,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v14/ptPT.json",
     "version_idioma": "14",
-    "version_minima_programa": "3.0.0.24"
+    "version_minima_programa": "3.0.0.24",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -925,7 +1040,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v14/vaES.json",
     "version_idioma": "14",
-    "version_minima_programa": "3.0.0.24"
+    "version_minima_programa": "3.0.0.24",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -933,7 +1049,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v14/caES.json",
     "version_idioma": "14",
-    "version_minima_programa": "3.0.0.24"
+    "version_minima_programa": "3.0.0.24",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "ruRU",
@@ -941,7 +1058,8 @@
     "bandera": "🇷🇺",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v14/ruRU.json",
     "version_idioma": "14",
-    "version_minima_programa": "3.0.0.24"
+    "version_minima_programa": "3.0.0.24",
+    "nombre_en": "Russian"
   },
   {
     "codigo": "esES",
@@ -949,7 +1067,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v15/esES.json",
     "version_idioma": "15",
-    "version_minima_programa": "3.0.0.25"
+    "version_minima_programa": "3.0.0.25",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -957,7 +1076,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v15/enEN.json",
     "version_idioma": "15",
-    "version_minima_programa": "3.0.0.25"
+    "version_minima_programa": "3.0.0.25",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -965,7 +1085,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v15/frFR.json",
     "version_idioma": "15",
-    "version_minima_programa": "3.0.0.25"
+    "version_minima_programa": "3.0.0.25",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -973,7 +1094,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v15/deDE.json",
     "version_idioma": "15",
-    "version_minima_programa": "3.0.0.25"
+    "version_minima_programa": "3.0.0.25",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -981,7 +1103,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v15/itIT.json",
     "version_idioma": "15",
-    "version_minima_programa": "3.0.0.25"
+    "version_minima_programa": "3.0.0.25",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -989,7 +1112,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v15/ptPT.json",
     "version_idioma": "15",
-    "version_minima_programa": "3.0.0.25"
+    "version_minima_programa": "3.0.0.25",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -997,7 +1121,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v15/vaES.json",
     "version_idioma": "15",
-    "version_minima_programa": "3.0.0.25"
+    "version_minima_programa": "3.0.0.25",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -1005,7 +1130,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v15/caES.json",
     "version_idioma": "15",
-    "version_minima_programa": "3.0.0.25"
+    "version_minima_programa": "3.0.0.25",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "ruRU",
@@ -1013,7 +1139,8 @@
     "bandera": "🇷🇺",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v15/ruRU.json",
     "version_idioma": "15",
-    "version_minima_programa": "3.0.0.25"
+    "version_minima_programa": "3.0.0.25",
+    "nombre_en": "Russian"
   },
   {
     "codigo": "esES",
@@ -1021,7 +1148,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v16/esES.json",
     "version_idioma": "16",
-    "version_minima_programa": "4.0.0.2"
+    "version_minima_programa": "4.0.0.2",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -1029,7 +1157,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v16/enEN.json",
     "version_idioma": "16",
-    "version_minima_programa": "4.0.0.2"
+    "version_minima_programa": "4.0.0.2",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -1037,7 +1166,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v16/frFR.json",
     "version_idioma": "16",
-    "version_minima_programa": "4.0.0.2"
+    "version_minima_programa": "4.0.0.2",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -1045,7 +1175,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v16/deDE.json",
     "version_idioma": "16",
-    "version_minima_programa": "4.0.0.2"
+    "version_minima_programa": "4.0.0.2",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -1053,7 +1184,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v16/itIT.json",
     "version_idioma": "16",
-    "version_minima_programa": "4.0.0.2"
+    "version_minima_programa": "4.0.0.2",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -1061,7 +1193,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v16/ptPT.json",
     "version_idioma": "16",
-    "version_minima_programa": "4.0.0.2"
+    "version_minima_programa": "4.0.0.2",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -1069,7 +1202,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v16/vaES.json",
     "version_idioma": "16",
-    "version_minima_programa": "4.0.0.2"
+    "version_minima_programa": "4.0.0.2",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -1077,7 +1211,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v16/caES.json",
     "version_idioma": "16",
-    "version_minima_programa": "4.0.0.2"
+    "version_minima_programa": "4.0.0.2",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "ruRU",
@@ -1085,7 +1220,8 @@
     "bandera": "🇷🇺",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v16/ruRU.json",
     "version_idioma": "16",
-    "version_minima_programa": "4.0.0.2"
+    "version_minima_programa": "4.0.0.2",
+    "nombre_en": "Russian"
   },
   {
     "codigo": "esES",
@@ -1093,7 +1229,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v17/esES.json",
     "version_idioma": "17",
-    "version_minima_programa": "4.0.0.3"
+    "version_minima_programa": "4.0.0.3",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -1101,7 +1238,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v17/enEN.json",
     "version_idioma": "17",
-    "version_minima_programa": "4.0.0.3"
+    "version_minima_programa": "4.0.0.3",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -1109,7 +1247,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v17/frFR.json",
     "version_idioma": "17",
-    "version_minima_programa": "4.0.0.3"
+    "version_minima_programa": "4.0.0.3",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -1117,7 +1256,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v17/deDE.json",
     "version_idioma": "17",
-    "version_minima_programa": "4.0.0.3"
+    "version_minima_programa": "4.0.0.3",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -1125,7 +1265,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v17/itIT.json",
     "version_idioma": "17",
-    "version_minima_programa": "4.0.0.3"
+    "version_minima_programa": "4.0.0.3",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -1133,7 +1274,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v17/ptPT.json",
     "version_idioma": "17",
-    "version_minima_programa": "4.0.0.3"
+    "version_minima_programa": "4.0.0.3",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -1141,7 +1283,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v17/vaES.json",
     "version_idioma": "17",
-    "version_minima_programa": "4.0.0.3"
+    "version_minima_programa": "4.0.0.3",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -1149,7 +1292,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v17/caES.json",
     "version_idioma": "17",
-    "version_minima_programa": "4.0.0.3"
+    "version_minima_programa": "4.0.0.3",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "ruRU",
@@ -1157,7 +1301,8 @@
     "bandera": "🇷🇺",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v17/ruRU.json",
     "version_idioma": "17",
-    "version_minima_programa": "4.0.0.3"
+    "version_minima_programa": "4.0.0.3",
+    "nombre_en": "Russian"
   },
   {
     "codigo": "esES",
@@ -1165,7 +1310,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/esES.json",
     "version_idioma": "18",
-    "version_minima_programa": "4.0.0.4"
+    "version_minima_programa": "4.0.0.4",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -1173,7 +1319,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/enEN.json",
     "version_idioma": "18",
-    "version_minima_programa": "4.0.0.4"
+    "version_minima_programa": "4.0.0.4",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -1181,7 +1328,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/frFR.json",
     "version_idioma": "18",
-    "version_minima_programa": "4.0.0.4"
+    "version_minima_programa": "4.0.0.4",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -1189,7 +1337,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/deDE.json",
     "version_idioma": "18",
-    "version_minima_programa": "4.0.0.4"
+    "version_minima_programa": "4.0.0.4",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -1197,7 +1346,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/itIT.json",
     "version_idioma": "18",
-    "version_minima_programa": "4.0.0.4"
+    "version_minima_programa": "4.0.0.4",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -1205,7 +1355,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/ptPT.json",
     "version_idioma": "18",
-    "version_minima_programa": "4.0.0.4"
+    "version_minima_programa": "4.0.0.4",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -1213,7 +1364,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/vaES.json",
     "version_idioma": "18",
-    "version_minima_programa": "4.0.0.4"
+    "version_minima_programa": "4.0.0.4",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -1221,7 +1373,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/caES.json",
     "version_idioma": "18",
-    "version_minima_programa": "4.0.0.4"
+    "version_minima_programa": "4.0.0.4",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "ruRU",
@@ -1229,7 +1382,8 @@
     "bandera": "🇷🇺",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v18/ruRU.json",
     "version_idioma": "18",
-    "version_minima_programa": "4.0.0.4"
+    "version_minima_programa": "4.0.0.4",
+    "nombre_en": "Russian"
   },
   {
     "codigo": "esES",
@@ -1237,7 +1391,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v19/esES.json",
     "version_idioma": "19",
-    "version_minima_programa": "4.1.0.0"
+    "version_minima_programa": "4.1.0.0",
+    "nombre_en": "Spanish (Spain)"
   },
   {
     "codigo": "enEN",
@@ -1245,7 +1400,8 @@
     "bandera": "🇬🇧",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v19/enEN.json",
     "version_idioma": "19",
-    "version_minima_programa": "4.1.0.0"
+    "version_minima_programa": "4.1.0.0",
+    "nombre_en": "English (United States)"
   },
   {
     "codigo": "frFR",
@@ -1253,7 +1409,8 @@
     "bandera": "🇫🇷",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v19/frFR.json",
     "version_idioma": "19",
-    "version_minima_programa": "4.1.0.0"
+    "version_minima_programa": "4.1.0.0",
+    "nombre_en": "French"
   },
   {
     "codigo": "deDE",
@@ -1261,7 +1418,8 @@
     "bandera": "🇩🇪",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v19/deDE.json",
     "version_idioma": "19",
-    "version_minima_programa": "4.1.0.0"
+    "version_minima_programa": "4.1.0.0",
+    "nombre_en": "German"
   },
   {
     "codigo": "itIT",
@@ -1269,7 +1427,8 @@
     "bandera": "🇮🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v19/itIT.json",
     "version_idioma": "19",
-    "version_minima_programa": "4.1.0.0"
+    "version_minima_programa": "4.1.0.0",
+    "nombre_en": "Italian"
   },
   {
     "codigo": "ptPT",
@@ -1277,7 +1436,8 @@
     "bandera": "🇵🇹",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v19/ptPT.json",
     "version_idioma": "19",
-    "version_minima_programa": "4.1.0.0"
+    "version_minima_programa": "4.1.0.0",
+    "nombre_en": "Portuguese (Portugal)"
   },
   {
     "codigo": "vaES",
@@ -1285,7 +1445,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v19/vaES.json",
     "version_idioma": "19",
-    "version_minima_programa": "4.1.0.0"
+    "version_minima_programa": "4.1.0.0",
+    "nombre_en": "Valencian"
   },
   {
     "codigo": "caES",
@@ -1293,7 +1454,8 @@
     "bandera": "🇪🇸",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v19/caES.json",
     "version_idioma": "19",
-    "version_minima_programa": "4.1.0.0"
+    "version_minima_programa": "4.1.0.0",
+    "nombre_en": "Catalan"
   },
   {
     "codigo": "ruRU",
@@ -1301,6 +1463,574 @@
     "bandera": "🇷🇺",
     "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v19/ruRU.json",
     "version_idioma": "19",
-    "version_minima_programa": "4.1.0.0"
+    "version_minima_programa": "4.1.0.0",
+    "nombre_en": "Russian"
+  },
+  {
+    "codigo": "esES",
+    "nombre": "Español (España)",
+    "nombre_en": "Spanish (Spain)",
+    "bandera": "🇪🇸",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/esES.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "caES",
+    "nombre": "Català",
+    "nombre_en": "Catalan",
+    "bandera": "🇪🇸",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/caES.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "deDE",
+    "nombre": "Deutsch",
+    "nombre_en": "German",
+    "bandera": "🇩🇪",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/deDE.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "enEN",
+    "nombre": "English (United States)",
+    "nombre_en": "English (United States)",
+    "bandera": "🇺🇸",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/enEN.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "frFR",
+    "nombre": "Français",
+    "nombre_en": "French",
+    "bandera": "🇫🇷",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/frFR.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "itIT",
+    "nombre": "Italiano",
+    "nombre_en": "Italian",
+    "bandera": "🇮🇹",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/itIT.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "ptPT",
+    "nombre": "Português (Portugal)",
+    "nombre_en": "Portuguese (Portugal)",
+    "bandera": "🇵🇹",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/ptPT.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "ruRU",
+    "nombre": "Русский",
+    "nombre_en": "Russian",
+    "bandera": "🇷🇺",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/ruRU.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "vaES",
+    "nombre": "Valencià",
+    "nombre_en": "Valencian",
+    "bandera": "🇪🇸",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/vaES.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "azAZ",
+    "nombre": "Azərbaycanca",
+    "nombre_en": "Azerbaijani",
+    "bandera": "🇦🇿",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/azAZ.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "bgBG",
+    "nombre": "Български",
+    "nombre_en": "Bulgarian",
+    "bandera": "🇧🇬",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/bgBG.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "bnBD",
+    "nombre": "বাংলা",
+    "nombre_en": "Bengali",
+    "bandera": "🇧🇩",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/bnBD.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "bsBA",
+    "nombre": "Bosanski",
+    "nombre_en": "Bosnian",
+    "bandera": "🇧🇦",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/bsBA.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "csCZ",
+    "nombre": "Čeština",
+    "nombre_en": "Czech",
+    "bandera": "🇨🇿",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/csCZ.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "daDK",
+    "nombre": "Dansk",
+    "nombre_en": "Danish",
+    "bandera": "🇩🇰",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/daDK.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "elGR",
+    "nombre": "Ελληνικά",
+    "nombre_en": "Greek",
+    "bandera": "🇬🇷",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/elGR.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "enGB",
+    "nombre": "English (United Kingdom)",
+    "nombre_en": "English (United Kingdom)",
+    "bandera": "🇬🇧",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/enGB.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "esLA",
+    "nombre": "Español (Latinoamérica)",
+    "nombre_en": "Spanish (Latin America)",
+    "bandera": "🇲🇽",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/esLA.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "etEE",
+    "nombre": "Eesti",
+    "nombre_en": "Estonian",
+    "bandera": "🇪🇪",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/etEE.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "euES",
+    "nombre": "Euskara",
+    "nombre_en": "Basque",
+    "bandera": "🇪🇸",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/euES.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "fiFI",
+    "nombre": "Suomi",
+    "nombre_en": "Finnish",
+    "bandera": "🇫🇮",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/fiFI.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "glES",
+    "nombre": "Galego",
+    "nombre_en": "Galician",
+    "bandera": "🇪🇸",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/glES.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "hiIN",
+    "nombre": "हिन्दी",
+    "nombre_en": "Hindi",
+    "bandera": "🇮🇳",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/hiIN.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "hrHR",
+    "nombre": "Hrvatski",
+    "nombre_en": "Croatian",
+    "bandera": "🇭🇷",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/hrHR.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "huHU",
+    "nombre": "Magyar",
+    "nombre_en": "Hungarian",
+    "bandera": "🇭🇺",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/huHU.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "hyAM",
+    "nombre": "Հայերեն",
+    "nombre_en": "Armenian",
+    "bandera": "🇦🇲",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/hyAM.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "idID",
+    "nombre": "Bahasa Indonesia",
+    "nombre_en": "Indonesian",
+    "bandera": "🇮🇩",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/idID.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "jaJP",
+    "nombre": "日本語",
+    "nombre_en": "Japanese",
+    "bandera": "🇯🇵",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/jaJP.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "kaGE",
+    "nombre": "ქართული",
+    "nombre_en": "Georgian",
+    "bandera": "🇬🇪",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/kaGE.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "kkKZ",
+    "nombre": "Қазақша",
+    "nombre_en": "Kazakh",
+    "bandera": "🇰🇿",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/kkKZ.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "kmKH",
+    "nombre": "ខ្មែរ",
+    "nombre_en": "Khmer",
+    "bandera": "🇰🇭",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/kmKH.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "koKR",
+    "nombre": "한국어",
+    "nombre_en": "Korean",
+    "bandera": "🇰🇷",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/koKR.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "kyKG",
+    "nombre": "Кыргызча",
+    "nombre_en": "Kyrgyz",
+    "bandera": "🇰🇬",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/kyKG.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "loLA",
+    "nombre": "ລາວ",
+    "nombre_en": "Lao",
+    "bandera": "🇱🇦",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/loLA.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "ltLT",
+    "nombre": "Lietuvių",
+    "nombre_en": "Lithuanian",
+    "bandera": "🇱🇹",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/ltLT.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "lvLV",
+    "nombre": "Latviešu",
+    "nombre_en": "Latvian",
+    "bandera": "🇱🇻",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/lvLV.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "mkMK",
+    "nombre": "Македонски",
+    "nombre_en": "Macedonian",
+    "bandera": "🇲🇰",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/mkMK.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "mrIN",
+    "nombre": "मराठी",
+    "nombre_en": "Marathi",
+    "bandera": "🇮🇳",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/mrIN.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "msMY",
+    "nombre": "Bahasa Melayu",
+    "nombre_en": "Malay",
+    "bandera": "🇲🇾",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/msMY.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "myMM",
+    "nombre": "မြန်မာ",
+    "nombre_en": "Burmese",
+    "bandera": "🇲🇲",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/myMM.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "nbNO",
+    "nombre": "Norsk bokmål",
+    "nombre_en": "Norwegian (Bokmål)",
+    "bandera": "🇳🇴",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/nbNO.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "nlNL",
+    "nombre": "Nederlands",
+    "nombre_en": "Dutch",
+    "bandera": "🇳🇱",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/nlNL.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "plPL",
+    "nombre": "Polski",
+    "nombre_en": "Polish",
+    "bandera": "🇵🇱",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/plPL.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "ptBR",
+    "nombre": "Português (Brasil)",
+    "nombre_en": "Portuguese (Brazil)",
+    "bandera": "🇧🇷",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/ptBR.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "roRO",
+    "nombre": "Română",
+    "nombre_en": "Romanian",
+    "bandera": "🇷🇴",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/roRO.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "siLK",
+    "nombre": "සිංහල",
+    "nombre_en": "Sinhala",
+    "bandera": "🇱🇰",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/siLK.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "skSK",
+    "nombre": "Slovenčina",
+    "nombre_en": "Slovak",
+    "bandera": "🇸🇰",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/skSK.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "slSI",
+    "nombre": "Slovenščina",
+    "nombre_en": "Slovenian",
+    "bandera": "🇸🇮",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/slSI.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "sqAL",
+    "nombre": "Shqip",
+    "nombre_en": "Albanian",
+    "bandera": "🇦🇱",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/sqAL.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "srCyrl",
+    "nombre": "Српски (ћирилица)",
+    "nombre_en": "Serbian (Cyrillic)",
+    "bandera": "🇷🇸",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/srCyrl.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "srLatn",
+    "nombre": "Srpski (latinica)",
+    "nombre_en": "Serbian (Latin)",
+    "bandera": "🇷🇸",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/srLatn.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "svSE",
+    "nombre": "Svenska",
+    "nombre_en": "Swedish",
+    "bandera": "🇸🇪",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/svSE.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "taIN",
+    "nombre": "தமிழ்",
+    "nombre_en": "Tamil",
+    "bandera": "🇮🇳",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/taIN.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "teIN",
+    "nombre": "తెలుగు",
+    "nombre_en": "Telugu",
+    "bandera": "🇮🇳",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/teIN.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "tgTJ",
+    "nombre": "Тоҷикӣ",
+    "nombre_en": "Tajik",
+    "bandera": "🇹🇯",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/tgTJ.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "thTH",
+    "nombre": "ไทย",
+    "nombre_en": "Thai",
+    "bandera": "🇹🇭",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/thTH.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "tlPH",
+    "nombre": "Filipino",
+    "nombre_en": "Filipino",
+    "bandera": "🇵🇭",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/tlPH.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "trTR",
+    "nombre": "Türkçe",
+    "nombre_en": "Turkish",
+    "bandera": "🇹🇷",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/trTR.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "ukUA",
+    "nombre": "Українська",
+    "nombre_en": "Ukrainian",
+    "bandera": "🇺🇦",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/ukUA.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "uzUZ",
+    "nombre": "Oʻzbekcha",
+    "nombre_en": "Uzbek",
+    "bandera": "🇺🇿",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/uzUZ.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "viVN",
+    "nombre": "Tiếng Việt",
+    "nombre_en": "Vietnamese",
+    "bandera": "🇻🇳",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/viVN.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "zhCN",
+    "nombre": "简体中文",
+    "nombre_en": "Chinese (Simplified)",
+    "bandera": "🇨🇳",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/zhCN.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
+  },
+  {
+    "codigo": "zhTW",
+    "nombre": "繁體中文",
+    "nombre_en": "Chinese (Traditional)",
+    "bandera": "🇹🇼",
+    "url": "https://github.com/flowmaticc/vexo-translations/releases/download/v20/zhTW.json",
+    "version_idioma": "20",
+    "version_minima_programa": "4.1.1.0"
   }
 ]
